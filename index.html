@@ -10,67 +10,182 @@
 <body>
 
     <header>
-        <div class="container">
+        <div class="container header-content">
             <h1>Burger House</h1>
 
             <nav>
                 <a href="index.html">Home</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Sobre Nós</a>
                 <a href="contato.html">Contato</a>
+                <a href="contato.html" class="nav-btn">Fazer Pedido</a>
             </nav>
         </div>
     </header>
 
-    <section class="banner">
-        <div class="container">
-            <h2>O melhor hambúrguer da cidade!</h2>
+    <main>
+        <section class="banner">
+            <div class="container banner-content">
+                <div class="banner-text">
+                    <h2>O melhor hambúrguer da cidade!</h2>
 
-            <p>
-                Hambúrguer artesanal, ingredientes frescos e muito sabor.
-            </p>
+                    <p>
+                        Hambúrguer artesanal, ingredientes frescos e muito sabor.
+                    </p>
 
-            <a href="contato.html" class="btn">
-                Fazer Pedido
-            </a>
-        </div>
-    </section>
+                    <div class="banner-buttons">
+                        <a href="contato.html" class="btn">Fazer Pedido</a>
+                        <a href="#cardapio" class="btn-outline">Ver Cardápio</a>
+                    </div>
+                </div>
 
-    <section class="sobre">
-        <div class="container">
-            <h2>Sobre Nós</h2>
-
-            <p>
-                Somos uma hamburgueria especializada em hambúrguer artesanal,
-                oferecendo qualidade, sabor e atendimento diferenciado.
-            </p>
-        </div>
-    </section>
-
-    <section class="cards">
-        <div class="container">
-
-            <div class="card">
-                <img src="assets/images/hamburguer1.jpeg" alt="hamburguer1"/>
-                <h3>Burger Clássico</h3>
-                <p>Pão brioche, carne 180g, queijo e molho especial.</p>
+                <div class="banner-image">
+                    <img src="assets/images/hamburguer1.jpeg" alt="Hambúrguer artesanal da Burger House">
+                </div>
             </div>
+        </section>
 
-            <div class="card">
-                <img src="assets/images/hamburguer2.jpeg" alt="hamburguer2" />
-                <h3>Cheddar Bacon</h3>
-                <p>Hambúrguer artesanal com cheddar cremoso e bacon crocante.</p>
+        <section class="beneficios">
+            <div class="container beneficios-content">
+
+                <div class="beneficio">
+                    <span>🍔</span>
+                    <div>
+                        <h3>Ingredientes Frescos</h3>
+                        <p>Selecionamos os melhores ingredientes todos os dias.</p>
+                    </div>
+                </div>
+
+                <div class="beneficio">
+                    <span>⭐</span>
+                    <div>
+                        <h3>Qualidade Premium</h3>
+                        <p>Carne artesanal preparada com muito cuidado.</p>
+                    </div>
+                </div>
+
+                <div class="beneficio">
+                    <span>🛵</span>
+                    <div>
+                        <h3>Entrega Rápida</h3>
+                        <p>Seu pedido entregue com agilidade e segurança.</p>
+                    </div>
+                </div>
+
             </div>
+        </section>
 
-            <div class="card">
-                <img src="assets/images/hamburguer3.jpeg" alt="hamburguer3" />
-                <h3>Combo Especial</h3>
-                <p>Hambúrguer + fritas + refrigerante.</p>
+        <section class="sobre" id="sobre">
+            <div class="container">
+                <h2>Sobre Nós</h2>
+
+                <p>
+                    Somos uma hamburgueria especializada em hambúrguer artesanal,
+                    oferecendo qualidade, sabor e atendimento diferenciado.
+                </p>
             </div>
+        </section>
 
-        </div>
-    </section>
+        <section class="cards" id="cardapio">
+            <div class="container cards-content">
+
+                <div class="card">
+                    <img src="assets/images/hamburguer1.jpeg" alt="Burger clássico artesanal">
+                    <h3>Burger Clássico</h3>
+                    <p>Pão brioche, carne 180g, queijo e molho especial.</p>
+                    <strong>R$ 29,90</strong>
+                </div>
+
+                <div class="card">
+                    <img src="assets/images/hamburguer2.jpeg" alt="Hambúrguer cheddar bacon">
+                    <h3>Cheddar Bacon</h3>
+                    <p>Hambúrguer artesanal com cheddar cremoso e bacon crocante.</p>
+                    <strong>R$ 34,90</strong>
+                </div>
+
+                <div class="card">
+                    <img src="assets/images/hamburguer3.jpeg" alt="Combo especial com hambúrguer, fritas e refrigerante">
+                    <h3>Combo Especial</h3>
+                    <p>Hambúrguer + fritas + refrigerante.</p>
+                    <strong>R$ 39,90</strong>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="depoimentos">
+            <div class="container">
+                <h2>O que nossos clientes dizem</h2>
+
+                <div class="depoimentos-content">
+
+                    <div class="depoimento">
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <blockquote>
+                            “O melhor hambúrguer que já comi!”
+                        </blockquote>
+                        <h4>Lucas Almeida</h4>
+                    </div>
+
+                    <div class="depoimento">
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <blockquote>
+                            “Entrega rápida e preço justo.”
+                        </blockquote>
+                        <h4>Mariana Silva</h4>
+                    </div>
+
+                    <div class="depoimento">
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <blockquote>
+                            “Ingredientes de qualidade e sabor incrível.”
+                        </blockquote>
+                        <h4>Rafael Costa</h4>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container newsletter-content">
+                <div>
+                    <h2>Fique por dentro das novidades!</h2>
+                    <p>Cadastre seu e-mail e receba promoções exclusivas.</p>
+                </div>
+
+                <form>
+                    <input type="email" placeholder="Digite seu e-mail">
+                    <button type="submit">Cadastrar</button>
+                </form>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>© 2026 Burger House - Todos os direitos reservados.</p>
+        <div class="container footer-content">
+            <div>
+                <h3>Burger House</h3>
+                <p>Qualidade, sabor e paixão em cada mordida.</p>
+            </div>
+
+            <div>
+                <h3>Links rápidos</h3>
+                <a href="index.html">Home</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Sobre Nós</a>
+                <a href="contato.html">Contato</a>
+            </div>
+
+            <div>
+                <h3>Contato</h3>
+                <p>(11) 99999-9999</p>
+                <p>contato@burgerhouse.com</p>
+                <p>Rua das Hamburguerias, 123</p>
+            </div>
+        </div>
+
+        <p class="copy">© 2026 Burger House - Todos os direitos reservados.</p>
     </footer>
 
     <script src="assets/js/script.js"></script>

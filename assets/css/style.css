@@ -10,20 +10,19 @@ body {
     color: #333;
 }
 
-/* Container padrão */
 .container {
     width: 90%;
     max-width: 1100px;
     margin: 0 auto;
 }
 
-/* Cabeçalho */
+/* Header */
 header {
     background-color: #111;
-    padding: 20px 0;
+    padding: 18px 0;
 }
 
-header .container {
+.header-content {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -34,67 +33,153 @@ header h1 {
     font-size: 28px;
 }
 
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 20px;
     font-weight: bold;
+    font-size: 15px;
 }
 
 nav a:hover {
     color: #ffb703;
 }
 
-/* Banner */
-.banner {
-    background-color: #222;
-    color: white;
-    text-align: center;
-    padding: 100px 20px;
+.nav-btn {
+    border: 1px solid #ffb703;
+    color: #ffb703;
+    padding: 8px 16px;
+    border-radius: 5px;
 }
 
-.banner h2 {
-    font-size: 40px;
+/* Banner */
+.banner {
+    background-color: #191919;
+    color: white;
+    padding: 70px 0;
+}
+
+.banner-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.banner-text {
+    flex: 1;
+}
+
+.banner-text h2 {
+    font-size: 42px;
     margin-bottom: 20px;
 }
 
-.banner p {
-    font-size: 16px;
+.banner-text p {
+    font-size: 18px;
     margin-bottom: 30px;
 }
 
-.btn {
+.banner-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn,
+.btn-outline {
     display: inline-block;
-    background-color: #ffb703;
-    color: black;
     padding: 12px 25px;
-    text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
+    text-decoration: none;
+}
+
+.btn {
+    background-color: #ffb703;
+    color: black;
 }
 
 .btn:hover {
     background-color: #e0a000;
 }
 
+.btn-outline {
+    color: white;
+    border: 1px solid white;
+}
+
+.btn-outline:hover {
+    background-color: white;
+    color: #111;
+}
+
+.banner-image {
+    flex: 1;
+}
+
+.banner-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Benefícios */
+.beneficios {
+    background-color: white;
+    padding: 25px 0;
+}
+
+.beneficios-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.beneficio {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.beneficio span {
+    font-size: 32px;
+}
+
+.beneficio h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.beneficio p {
+    font-size: 14px;
+}
+
 /* Sobre */
 .sobre {
-    padding: 60px 20px;
+    padding: 50px 20px 30px;
     text-align: center;
 }
 
 .sobre h2 {
     margin-bottom: 10px;
+    font-size: 28px;
 }
 
 /* Cards */
 .cards {
-    padding-bottom: 60px;
+    padding: 30px 0 60px;
 }
 
-.cards .container {
+.cards-content {
     display: flex;
-    gap: 20px;
+    gap: 25px;
 }
 
 .card {
@@ -102,8 +187,7 @@ nav a:hover {
     padding: 20px;
     border-radius: 8px;
     flex: 1;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
     transition: 0.3s;
 }
 
@@ -121,27 +205,118 @@ nav a:hover {
 
 .card h3 {
     margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+.card strong {
+    color: #ffb703;
+    font-size: 18px;
+}
+
+/* Depoimentos */
+.depoimentos {
+    background-color: #eeeeee;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.depoimentos h2 {
+    margin-bottom: 30px;
+}
+
+.depoimentos-content {
+    display: flex;
+    gap: 20px;
+}
+
+.depoimento {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.depoimento blockquote {
+    margin: 10px 0;
+    font-style: italic;
+}
+
+/* Newsletter */
+.newsletter {
+    background-color: #111;
+    color: white;
+    padding: 35px 0;
+}
+
+.newsletter-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.newsletter h2 {
+    color: #ffb703;
+    margin-bottom: 8px;
+}
+
+.newsletter form {
+    display: flex;
+    gap: 10px;
+}
+
+.newsletter input {
+    padding: 12px;
+    width: 280px;
+    border: none;
+    border-radius: 5px;
+}
+
+.newsletter button {
+    background-color: #ffb703;
+    color: black;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: #e0a000;
 }
 
 /* Página de contato */
 .contato {
     padding: 60px 20px;
+    min-height: 60vh;
+}
+
+.contato .container {
+    max-width: 700px;
 }
 
 .contato h2 {
-    margin-bottom: 30px;
     text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
 }
 
-form {
+.contato form {
     display: flex;
     flex-direction: column;
     gap: 15px;
-    margin-bottom: 40px;
+    margin-bottom: 35px;
 }
 
-input,
-textarea {
+.contato input,
+.contato textarea {
+    width: 100%;
     padding: 12px;
     border: 1px solid #ccc;
     border-radius: 5px;
@@ -149,86 +324,114 @@ textarea {
     font-size: 16px;
 }
 
-textarea {
-    height: 120px;
+.contato textarea {
+    height: 130px;
     resize: none;
 }
 
-button {
+.contato button {
     background-color: #ffb703;
+    color: black;
     border: none;
     padding: 12px;
-    cursor: pointer;
-    font-weight: bold;
     border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
     font-size: 16px;
 }
 
-button:hover {
+.contato button:hover {
     background-color: #e0a000;
 }
 
 .info-contato {
     background-color: white;
-    padding: 20px;
+    padding: 25px;
     border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
 .info-contato h3 {
     margin-bottom: 15px;
+    color: #111;
 }
 
 .info-contato p {
     margin-bottom: 10px;
 }
 
-/* Rodapé */
+/* Footer */
 footer {
-    background-color: #111;
+    background-color: #050505;
     color: white;
+    padding-top: 35px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.footer-content h3 {
+    color: #ffb703;
+    margin-bottom: 12px;
+}
+
+.footer-content a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 6px;
+}
+
+.footer-content a:hover {
+    color: #ffb703;
+}
+
+.copy {
     text-align: center;
-    padding: 20px;
+    border-top: 1px solid #222;
+    padding: 15px;
+    font-size: 14px;
 }
 
 /* Responsividade */
 @media (max-width: 768px) {
-    header .container {
+    .header-content,
+    .banner-content,
+    .beneficios-content,
+    .cards-content,
+    .depoimentos-content,
+    .newsletter-content,
+    .footer-content {
         flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 15px;
+        margin-top: 15px;
     }
 
-    nav a {
-        margin: 0 10px;
+    .banner-text h2 {
+        font-size: 32px;
     }
 
-    .banner {
-        padding: 80px 20px;
+    .banner-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
     }
 
-    .banner h2 {
-        font-size: 30px;
-    }
-
-    .cards .container {
+    .newsletter form {
         flex-direction: column;
-    }
-}
-
-@media (max-width: 480px) {
-    header h1 {
-        font-size: 24px;
+        width: 100%;
     }
 
-    .banner h2 {
-        font-size: 26px;
-    }
-
-    .banner p {
-        font-size: 15px;
-    }
-
-    .btn {
-        padding: 10px 20px;
+    .newsletter input {
+        width: 100%;
     }
 }
